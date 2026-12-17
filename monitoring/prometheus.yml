@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: distributed-job-scheduler
+    metrics_path: /metrics
+    static_configs:
+      - targets: ['api1:3000', 'api2:3000']

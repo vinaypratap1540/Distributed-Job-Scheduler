@@ -1,0 +1,25 @@
+{
+  "name": "distributed-job-scheduler",
+  "version": "1.0.0",
+  "description": "Fault-tolerant distributed job scheduler built with Node.js, MongoDB and Redis",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "api": "node src/bin/api.js",
+    "scheduler": "node src/bin/scheduler.js",
+    "worker": "node src/bin/worker.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "demo:crash": "node scripts/crash-demo.js",
+    "loadtest": "node scripts/load-test.js",
+    "shard:setup": "node scripts/shard-setup.js"
+  },
+  "dependencies": {
+    "cron-parser": "^4.9.0",
+    "express": "^4.22.3",
+    "ioredis": "^5.11.1",
+    "mongodb": "^6.22.0"
+  }
+}
